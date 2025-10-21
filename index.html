@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jesús Bruno | Portafolio</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      background-color: #0b1a2e; /* Azul oscuro elegante */
+      overflow: hidden;
+    }
+
+    iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* Carga suave (opcional) */
+    iframe {
+      opacity: 0;
+      transition: opacity 0.5s ease-in-out;
+    }
+    iframe.loaded {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <iframe 
+    id="frame" 
+    src="https://spamiora.ddns.net/portafolio.html" 
+    title="Portafolio de Jesús Bruno"
+  ></iframe>
+
+  <script>
+    // Efecto suave al cargar
+    const frame = document.getElementById('frame');
+    frame.addEventListener('load', () => {
+      frame.classList.add('loaded');
+    });
+  </script>
+</body>
+</html>
